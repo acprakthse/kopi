@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Plata Boga Indonesia | Indonesian Green Beans &amp; Roasted Coffee</title>
+  <meta name="description" content="Explore Indonesian coffee from Plata Boga Indonesia, a direct-sourcing green coffee supplier and roastery. Compare origins, review lot specifications and request samples.">
+  <meta name="theme-color" content="#13281e">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/photos/origin.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="coffee-data.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></symbol>
+    <symbol id="print" viewBox="0 0 24 24"><path d="M6 7V3h12v4M6 17H2V8h20v9h-4M6 14h12v7H6zM17 11h1"/></symbol>
+  </svg>
+  <a class="skip" href="#coffees" data-id="Ke katalog">Skip to coffees</a>
+  <header>
+    <div class="bar wrap">
+      <a href="#home" class="brand" aria-label="Plata Boga Indonesia">
+        <img width="56" height="52" src="assets/mark.svg" alt="">
+        <span>Plata Boga<small>Indonesia</small></span>
+      </a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home" aria-current="location" data-id="Beranda">Home</a>
+        <a href="#story" data-id="Tentang Kami">Our Story</a>
+        <a href="#coffees" data-id="Kopi Kami">Our Coffees</a>
+        <a href="#quality" data-id="Kualitas">Quality</a>
+        <a href="#export" data-id="Ekspor">Export</a>
+        <a href="#contact" class="mobile-contact" data-id="Hubungi Kami">Get in Touch</a>
+      </nav>
+      <div class="tools">
+        <label class="language">
+          <svg class="icon"><use href="#globe"/></svg>
+          <span id="language-code">EN</span>
+          <svg class="icon"><use href="#chevron"/></svg>
+          <select aria-label="Language / Bahasa" id="language"><option value="en">English</option><option value="id">Indonesia</option></select>
+        </label>
+        <a class="btn outline" href="#contact"><span data-id="Hubungi Kami">Get in Touch</span><svg class="icon"><use href="#diagonal"/></svg></a>
+        <button id="toggle" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg class="icon"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-label="Plata Boga Indonesia">
+      <div class="scenes" aria-hidden="true">
+        <img src="assets/photos/origin.jpg" class="active" alt="" fetchpriority="high">
+        <img src="assets/photos/green.jpg" alt="" fetchpriority="low">
+        <img src="assets/photos/roast.jpg" alt="" fetchpriority="low">
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy" aria-live="polite" aria-atomic="true">
+          <div class="eyebrow"><span id="category">Green Beans &amp; Roastery</span></div>
+          <h1><span>Indonesian Coffee,</span><em>Direct from Origin.</em></h1>
+          <p>We source directly from Indonesian farmers to supply green beans and freshly roasted coffee to buyers worldwide.</p>
+        </div>
+        <div class="actions">
+          <a href="#coffees" class="btn gold"><span data-id="Jelajahi Kopi">Explore Our Coffees</span><svg class="icon"><use href="#arrow"/></svg></a>
+          <button class="btn outline" id="sample"><span data-id="Minta Sampel">Request a Sample</span><svg class="icon"><use href="#diagonal"/></svg></button>
+        </div>
+        <div class="hero-foot">
+          <div class="controller">
+            <button class="circle prev" aria-label="Previous slide"><svg class="icon"><use href="#arrow"/></svg></button>
+            <button class="circle next" aria-label="Next slide"><svg class="icon"><use href="#arrow"/></svg></button>
+            <span class="count">01</span><span class="track"></span><span>03</span>
+          </div>
+          <a class="scroll" href="#story"><span class="mouse"></span><span data-id="Gulir ke bawah">Scroll to discover</span></a>
+          <div class="place"><svg class="icon"><use href="#pin"/></svg><span>West Java, Indonesia</span></div>
+        </div>
+      </div>
+    </section>
+    <noscript>Please enable JavaScript to explore coffee lots and prepare an inquiry.</noscript>
+    <section id="story" class="wrap section split"></section>
+    <section id="coffees" class="section"><div class="wrap"></div></section>
+    <section id="quality" class="section"><div class="wrap split"></div></section>
+    <section id="export" class="wrap split section"></section>
+    <section id="contact" class="section"><div class="wrap split"></div></section>
+  </main>
+  <footer><div class="wrap"></div></footer>
+  <dialog aria-labelledby="lot-title" id="lot"></dialog>
+  <dialog aria-labelledby="draft-title" id="draft"></dialog>
+</body>
+</html>
